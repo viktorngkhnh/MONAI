@@ -102,3 +102,19 @@ Ask and answer questions over on [MONAI's GitHub Discussions tab](https://github
 - conda-forge: <https://anaconda.org/conda-forge/monai>
 - Weekly previews: <https://pypi.org/project/monai-weekly/>
 - Docker Hub: <https://hub.docker.com/r/projectmonai/monai>
+
+
+### Quick Usage Example
+
+Below is a minimal example of initializing a 3D UNet model in MONAI:
+
+```python
+from monai.networks.nets import UNet
+
+model = UNet(
+    spatial_dims=3,
+    in_channels=1,
+    out_channels=2,
+    channels=(16, 32, 64, 128),
+    strides=(2, 2, 2),
+)
